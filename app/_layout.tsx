@@ -1,6 +1,7 @@
-import { Stack } from "expo-router";
-import "../global.css"
+import { Slot } from "expo-router";
+import { Ionicons } from "@expo/vector-icons";
+import '../global.css';
 
-export default function RootLayout() {
-  return <Stack />;
+export default function TabsLayout() {
+  return <Slot />
 }
